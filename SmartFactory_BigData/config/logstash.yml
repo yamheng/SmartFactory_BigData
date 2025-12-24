@@ -1,0 +1,4 @@
+http.host: "0.0.0.0"
+xpack.monitoring.enabled: false
+# 关键配置：强制单线程工作，防止写入 HDFS 时产生文件冲突
+pipeline.workers: 1
